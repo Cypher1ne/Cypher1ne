@@ -1,4 +1,7 @@
-# Soumitra Patra | Security Analyst
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=240&color=0A0A0A&stroke=B5121B&strokeWidth=2&section=header&text=SOUMITRA%20PATRA&fontSize=58&fontColor=F2F2F2&fontAlignY=42&desc=SECURITY%20ANALYST%20%2F%20OFFENSIVE%20SECURITY%20%2F%20RESEARCH&descSize=14&descColor=B5121B&descAlignY=65&animation=fadeIn" />
+</div>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Security+Analyst;Web+Application+%26+API+Security;Network+Penetration+Testing;Active+Directory+Security;Continuous+Learning+%7C+Hands-on+Research" alt="Typing SVG" />
